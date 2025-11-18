@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_filter"
+        android:icon="@drawable/ic_filter"
+        android:title="Filter"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/menu_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="Sort"
+        app:showAsAction="ifRoom">
+        <!-- Sub-menu untuk opsi sorting -->
+        <menu>
+            <item
+                android:id="@+id/sort_az"
+                android:title="Nama Transaksi (A-Z)" />
+            <item
+                android:id="@+id/sort_amount_desc"
+                android:title="Jumlah (Terbesar ke Terkecil)" />
+            <item
+                android:id="@+id/sort_amount_asc"
+                android:title="Jumlah (Terkecil ke Terbesar)" />
+            <item
+                android:id="@+id/sort_reset"
+                android:title="Reset Urutan" />
+        </menu>
+    </item>
+
+</menu>

@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema override untuk mode GELAP -->
+    <style name="Theme.MyExpenseTrackerDwiAmmar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Warna utama aplikasi (Toolbar, Tombol, dll.) -->
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorPrimaryVariant">@color/blue_primary_dark</item>
+        <item name="colorOnPrimary">@color/blue_on_primary</item>
+
+        <!-- Warna sekunder (FAB, Aksen, dll.) -->
+        <item name="colorSecondary">@color/orange_accent</item>
+        <item name="colorSecondaryVariant">@color/orange_accent_dark</item>
+        <item name="colorOnSecondary">@color/orange_on_accent</item>
+
+        <!-- Warna Latar Belakang & Surface (INI YANG BERBEDA) -->
+        <item name="android:colorBackground">@color/dark_background</item>
+        <item name="colorSurface">@color/dark_surface</item>
+
+        <!-- Warna Teks & Ikon (INI JUGA BERBEDA) -->
+        <item name="colorOnBackground">@color/dark_on_background</item>
+        <item name="colorOnSurface">@color/dark_on_surface</item>
+
+        <!-- Warna Status Bar -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+
+        <!-- Atribut kustom untuk warna teks pengeluaran (INI JUGA BERBEDA) -->
+        <item name="colorExpense">@color/dark_expense_text</item>
+    </style>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hapus semua warna lama seperti purple_500, teal_200, dll. -->
+
+    <!-- PALET UTAMA (digunakan untuk Light & Dark Theme) -->
+    <color name="blue_primary">#0061A4</color>
+    <color name="blue_primary_dark">#004A7C</color>
+    <color name="blue_on_primary">#FFFFFF</color>
+
+    <color name="orange_accent">#FF5722</color>
+    <color name="orange_accent_dark">#E64A19</color>
+    <color name="orange_on_accent">#FFFFFF</color>
+
+    <!-- Warna Semantik untuk Teks & Latar Belakang -->
+
+    <!-- Light Theme -->
+    <color name="light_background">#FDFBFF</color>
+    <color name="light_surface">#FDFBFF</color> <!-- Warna untuk CardView, BottomSheet, dll. -->
+    <color name="light_on_background">#1A1C1E</color> <!-- Warna teks di atas background -->
+    <color name="light_on_surface">#1A1C1E</color> <!-- Warna teks di atas surface -->
+    <color name="light_text_secondary">#757575</color>
+    <color name="light_expense_text">#B00020</color> <!-- Warna merah untuk nominal pengeluaran -->
+    <color name="light_stroke">#D1D1D1</color>
+
+    <!-- Dark Theme -->
+    <color name="dark_background">#1A1C1E</color>
+    <color name="dark_surface">#25282B</color> <!-- Warna CardView di mode gelap, sedikit lebih terang dari background -->
+    <color name="dark_on_background">#E2E2E5</color>
+    <color name="dark_on_surface">#E2E2E5</color>
+    <color name="dark_text_secondary">#BDBDBD</color>
+    <color name="dark_expense_text">#FF8A80</color> <!-- Warna merah yang lebih lembut untuk mode gelap -->
+    <color name="dark_stroke">#424242</color>
+
+    <!-- Warna umum -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,3 @@
+<resources>
+    <attr name="colorExpense" format="color"/>
+</resources>
